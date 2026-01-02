@@ -1,0 +1,7 @@
+This project is a simple Weather Application developed using HTML, CSS, and JavaScript. The application allows users to search for a city and view real-time weather information fetched from an external API.
+
+Users can enter a city name and retrieve details such as temperature, humidity, and current weather condition. A weather icon is also displayed based on the current condition. While the data is being fetched, a loading indicator is shown to improve user experience. Once the data is loaded, the loading indicator is hidden automatically.
+
+The application also includes a refresh feature that reloads the weather data for the last searched city. Basic error handling is implemented to notify the user if an invalid city name is entered or if the data cannot be retrieved.
+
+To use the application, the user simply enters a city name in the input field and clicks the search button. After the weather information is displayed, the refresh button can be used to reload the data for the same city.

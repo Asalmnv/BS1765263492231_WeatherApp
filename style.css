@@ -1,0 +1,133 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f6fa;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 400px;
+    width: 90%;
+    margin: 50px auto;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+}
+
+.search-box input {
+    padding: 10px;
+    font-size: 16px;
+}
+
+.search-box button {
+    padding: 10px 15px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.search-box input {
+    min-width: 0;
+}
+
+.weather-box {
+    margin-top: 30px;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.weather-box h2 {
+    margin-bottom: 10px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.loading {
+    display: none;
+    margin-top: 15px;
+    font-size: 18px;
+    color: #555;
+}
+
+.loading::after {
+    content: "";
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    margin-left: 8px;
+    border: 3px solid #ccc;
+    border-top-color: #333;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+.temperature,
+.humidity,
+.condition {
+    font-size: 18px;
+    margin: 8px 0;
+    text-align: left;
+}
+
+.weather-box {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+#refreshBtn {
+    padding: 10px 15px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#weatherIcon {
+    width: 80px;
+    height: 80px;
+    margin: 10px auto;
+    display: none;
+}
+
+@media (max-width: 600px) {
+    .container {
+        margin: 20px auto;
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    .search-box input,
+    .search-box button {
+        width: 100%;
+        font-size: 15px;
+
+    }
+
+    .temperature,
+    .humidity,
+    .condition {
+        font-size: 16px;
+    }
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
